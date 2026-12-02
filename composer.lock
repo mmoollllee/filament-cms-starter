@@ -4902,16 +4902,16 @@
         },
         {
             "name": "mmoollllee/filament-builder-extensions",
-            "version": "v0.3.1",
+            "version": "v0.3.2",
             "source": {
                 "type": "git",
                 "url": "git@github.com:mmoollllee/filament-builder-extensions.git",
-                "reference": "a378319b9160cbf7529bdf217bd8f498f26bd4ca"
+                "reference": "9cfef033a68e7d0df5d71f0891b2a2c8b3c0b409"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-builder-extensions/zipball/a378319b9160cbf7529bdf217bd8f498f26bd4ca",
-                "reference": "a378319b9160cbf7529bdf217bd8f498f26bd4ca",
+                "url": "https://api.github.com/repos/mmoollllee/filament-builder-extensions/zipball/9cfef033a68e7d0df5d71f0891b2a2c8b3c0b409",
+                "reference": "9cfef033a68e7d0df5d71f0891b2a2c8b3c0b409",
                 "shasum": ""
             },
             "require": {
@@ -4993,7 +4993,7 @@
                 "repeater",
                 "title"
             ],
-            "time": "2026-12-01T10:14:26+00:00"
+            "time": "2026-12-01T11:01:09+00:00"
         },
         {
             "name": "mmoollllee/filament-cms",
@@ -5148,16 +5148,16 @@
         },
         {
             "name": "mmoollllee/filament-media-library-extensions",
-            "version": "v0.2.4",
+            "version": "v0.2.5",
             "source": {
                 "type": "git",
                 "url": "git@github.com:mmoollllee/filament-media-library-extensions.git",
-                "reference": "aa1abc635a794d1b0bb46dda871a5dd569a65647"
+                "reference": "4242fd91c719829a97e1b911c2d1dfcaca9fd0a0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-media-library-extensions/zipball/aa1abc635a794d1b0bb46dda871a5dd569a65647",
-                "reference": "aa1abc635a794d1b0bb46dda871a5dd569a65647",
+                "url": "https://api.github.com/repos/mmoollllee/filament-media-library-extensions/zipball/4242fd91c719829a97e1b911c2d1dfcaca9fd0a0",
+                "reference": "4242fd91c719829a97e1b911c2d1dfcaca9fd0a0",
                 "shasum": ""
             },
             "require": {
@@ -5209,7 +5209,7 @@
                 "media-picker",
                 "upload"
             ],
-            "time": "2026-12-01T10:14:39+00:00"
+            "time": "2026-12-01T19:14:01+00:00"
         },
         {
             "name": "mmoollllee/filament-tenant-access",
