@@ -1,7 +1,7 @@
 /*
  * Panel styles for the package, PRECOMPILED (plain CSS, no Tailwind required).
  *
- * Registered as a Filament asset by CmsServiceProvider, so the block builder
+ * Registered as a Filament asset by CmsCoreServiceProvider, so the block builder
  * (inactive pill, dimming, preview interaction, inline editing), the custom-block
  * previews and the package's panel partials work in every panel out of the box —
  * with or without a custom vite theme. An app theme that imports

@@ -14,7 +14,7 @@
         "php": "^8.4",
         "laravel/framework": "^13.8",
         "laravel/tinker": "^3.0",
-        "mmoollllee/filament-cms": "^0.25",
+        "mmoollllee/filament-cms": "^0.26",
         "mmoollllee/filament-consent-control": "^0.2",
         "mmoollllee/filament-media-library-extensions": "^0.2",
         "mmoollllee/filami": "^0.4",
@@ -118,6 +118,11 @@
             "name": "filament-cms",
             "type": "vcs",
             "url": "https://github.com/mmoollllee/filament-cms"
+        },
+        {
+            "name": "filament-cms-core",
+            "type": "vcs",
+            "url": "https://github.com/mmoollllee/filament-cms-core"
         },
         {
             "name": "filament-tenant-access",

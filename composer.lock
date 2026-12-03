@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c18d4681e2cf4c00d3e55b0ae1164c90",
+    "content-hash": "aca426914c3e4c576ba6a7c6df70f574",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -4998,16 +4998,16 @@
         },
         {
             "name": "mmoollllee/filament-cms",
-            "version": "v0.25.1",
+            "version": "v0.26.0",
             "source": {
                 "type": "git",
-                "url": "git@github.com:mmoollllee/filament-cms.git",
-                "reference": "7b4e75546fea4144d462faa28bc01c2b2dbc7c02"
+                "url": "https://github.com/mmoollllee/filament-cms.git",
+                "reference": "4ff09dcc90d014ffefe0fe3e033d4eac6263d80d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/7b4e75546fea4144d462faa28bc01c2b2dbc7c02",
-                "reference": "7b4e75546fea4144d462faa28bc01c2b2dbc7c02",
+                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/4ff09dcc90d014ffefe0fe3e033d4eac6263d80d",
+                "reference": "4ff09dcc90d014ffefe0fe3e033d4eac6263d80d",
                 "shasum": ""
             },
             "require": {
@@ -5019,6 +5019,7 @@
                 "filament/filament": "^5.12.1",
                 "mansoor/filament-versionable": "^5.1",
                 "mmoollllee/filament-builder-extensions": "^0.3.1",
+                "mmoollllee/filament-cms-core": "^0.26",
                 "mmoollllee/filament-tenant-access": "^0.1",
                 "pbmedia/laravel-ffmpeg": "^8.9",
                 "php": "^8.2",
@@ -5045,6 +5046,7 @@
             "extra": {
                 "laravel": {
                     "providers": [
+                        "Mmoollllee\\Cms\\CmsCoreServiceProvider",
                         "Mmoollllee\\Cms\\CmsServiceProvider"
                     ]
                 }
@@ -5052,10 +5054,7 @@
             "autoload": {
                 "psr-4": {
                     "Mmoollllee\\Cms\\": "src/"
-                },
-                "files": [
-                    "src/helpers.php"
-                ]
+                }
             },
             "autoload-dev": {
                 "psr-4": {
@@ -5079,7 +5078,88 @@
                 "MIT"
             ],
             "description": "Shared, updatable CMS engine for multi-tenant marketing websites (Laravel 12/13 + Filament v5): content types, block builder, layout presets, fragments, redirects and the complete admin panel.",
-            "time": "2026-12-01T10:17:19+00:00"
+            "support": {
+                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.0",
+                "issues": "https://github.com/mmoollllee/filament-cms/issues"
+            },
+            "time": "2026-12-03T10:27:58+00:00"
+        },
+        {
+            "name": "mmoollllee/filament-cms-core",
+            "version": "v0.26.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/mmoollllee/filament-cms-core.git",
+                "reference": "a837c31b8476cab8bb1120e086b083bcd6c09842"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/mmoollllee/filament-cms-core/zipball/a837c31b8476cab8bb1120e086b083bcd6c09842",
+                "reference": "a837c31b8476cab8bb1120e086b083bcd6c09842",
+                "shasum": ""
+            },
+            "require": {
+                "awcodes/richer-editor": "^2.1",
+                "blendbyte/filament-resource-lock": "^2.2",
+                "blendbyte/filament-title-with-slug": "^3.0",
+                "defstudio/filament-searchable-input": "^5.0",
+                "filament/filament": "^5.12.1",
+                "mansoor/filament-versionable": "^5.1",
+                "mmoollllee/filament-builder-extensions": "^0.3.1",
+                "php": "^8.2",
+                "ueberdosis/tiptap-php": "^2.1",
+                "yannkuesthardt/laravel-spamprotect": "^2.0|^3.0"
+            },
+            "require-dev": {
+                "mockery/mockery": "^1.6",
+                "orchestra/testbench": "^10.0",
+                "pestphp/pest": "^4.4",
+                "pestphp/pest-plugin-laravel": "^4.1"
+            },
+            "suggest": {
+                "mmoollllee/filament-media-library-extensions": "Upload button, inline and drop-zone uploads, auto-selection and the extended preview for the media picker (^0.2). Used automatically once installed.",
+                "mmoollllee/filami": "Umami analytics; the spam-protected contact links report their clicks through it (^0.4).",
+                "pbmedia/laravel-ffmpeg": "Re-encodes uploaded videos for the web (ConvertsUploadedVideos, and library videos under the media pipeline; ^8.9); needs an ffmpeg binary.",
+                "ralphjsmit/laravel-filament-media-library": "The media library behind every media field and the RichEditor's picker (^4.1, commercial — needs a licence and the satis.ralphjsmit.com repository). Wired automatically once installed.",
+                "spatie/laravel-medialibrary": "Required together with ralphjsmit/laravel-filament-media-library (^11.0)."
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Mmoollllee\\Cms\\CmsCoreServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Mmoollllee\\Cms\\": "src/"
+                },
+                "files": [
+                    "src/helpers.php"
+                ]
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Mmoollllee\\Cms\\Tests\\": "tests/",
+                    "Workbench\\App\\": "workbench/app/",
+                    "Workbench\\Database\\": "workbench/database/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "@php vendor/bin/pest"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "The content engine of filament-cms (Laravel 12/13 + Filament v5): content types, the block builder, the RichEditor stack, drafts, versions, locking and media — for sites built on filament-cms and for apps that bring their own tenancy and panels.",
+            "support": {
+                "source": "https://github.com/mmoollllee/filament-cms-core/tree/v0.26.0",
+                "issues": "https://github.com/mmoollllee/filament-cms-core/issues"
+            },
+            "time": "2026-12-03T10:28:06+00:00"
         },
         {
             "name": "mmoollllee/filament-consent-control",
