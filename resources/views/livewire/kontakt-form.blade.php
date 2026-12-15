@@ -55,7 +55,7 @@
             </div>
 
             <div>
-                <button type="submit" class="btn btn-brand" wire:loading.attr="disabled" wire:target="submit">
+                <button type="submit" class="btn btn-primary" wire:loading.attr="disabled" wire:target="submit">
                     <span wire:loading.remove wire:target="submit">Anfrage senden</span>
                     <span wire:loading wire:target="submit">Wird gesendet …</span>
                 </button>
