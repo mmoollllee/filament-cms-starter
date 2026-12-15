@@ -6,6 +6,12 @@
 @source '../**/*.blade.php';
 @source '../**/*.js';
 @source '../../vendor/mmoollllee/laravel-consent-control/resources/views/components/**/*.blade.php';
+/* The CMS packages' own views and blocks (the section block among them). Without
+   these, their classes reached the bundle only through storage/framework/views,
+   which is empty on a fresh server, so the first build there came out without them. */
+@source '../../vendor/mmoollllee/filament-cms/resources/views/**/*.blade.php';
+@source '../../vendor/mmoollllee/filament-cms-core/resources/views/**/*.blade.php';
+@source '../../vendor/mmoollllee/filament-cms-core/resources/blocks/**/*.blade.php';
 
 /* Layout-Preset safelist — shared with the Filament theme, see the file itself. */
 @import './site/_dynamic-classes.css';
