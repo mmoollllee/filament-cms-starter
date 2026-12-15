@@ -40,6 +40,7 @@
     --radius-panel: 2rem;
     --radius-section: 2.4rem;
 
-    /* Font sizes */
-    --font-size-heading: 1.6rem;
+    /* Font sizes — Tailwind 4 derives the `text-*` utilities from the
+       --text-* namespace, so `text-heading` only exists under this name. */
+    --text-heading: 1.6rem;
 }
