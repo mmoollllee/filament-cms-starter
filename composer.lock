@@ -5002,16 +5002,16 @@
         },
         {
             "name": "mmoollllee/filament-cms",
-            "version": "v0.26.4",
+            "version": "v0.26.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mmoollllee/filament-cms.git",
-                "reference": "32f3cf84143ab16ed47bc20de46d0fac3db751cd"
+                "reference": "772b8dfb6875bcaf842a408960da6292dde22230"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/32f3cf84143ab16ed47bc20de46d0fac3db751cd",
-                "reference": "32f3cf84143ab16ed47bc20de46d0fac3db751cd",
+                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/772b8dfb6875bcaf842a408960da6292dde22230",
+                "reference": "772b8dfb6875bcaf842a408960da6292dde22230",
                 "shasum": ""
             },
             "require": {
@@ -5087,10 +5087,10 @@
             ],
             "description": "Shared, updatable CMS engine for multi-tenant marketing websites (Laravel 12/13 + Filament v5): content types, block builder, layout presets, fragments, redirects and the complete admin panel.",
             "support": {
-                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.4",
+                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.6",
                 "issues": "https://github.com/mmoollllee/filament-cms/issues"
             },
-            "time": "2026-12-15T12:58:31+00:00"
+            "time": "2026-12-18T11:37:19+00:00"
         },
         {
             "name": "mmoollllee/filament-cms-core",
@@ -5525,20 +5525,21 @@
         },
         {
             "name": "mmoollllee/laravel-deployer",
-            "version": "v0.5.8",
+            "version": "v0.5.10",
             "source": {
                 "type": "git",
-                "url": "git@github.com:mmoollllee/laravel-deployer.git",
-                "reference": "fa762629ab2b83970fef8cd09cda07d817a1c1a7"
+                "url": "https://github.com/mmoollllee/laravel-deployer.git",
+                "reference": "0fc09ed7e0a18be019d86c4112f298df2c7202f1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/laravel-deployer/zipball/fa762629ab2b83970fef8cd09cda07d817a1c1a7",
-                "reference": "fa762629ab2b83970fef8cd09cda07d817a1c1a7",
+                "url": "https://api.github.com/repos/mmoollllee/laravel-deployer/zipball/0fc09ed7e0a18be019d86c4112f298df2c7202f1",
+                "reference": "0fc09ed7e0a18be019d86c4112f298df2c7202f1",
                 "shasum": ""
             },
             "require": {
                 "illuminate/console": "^12.0|^13.0",
+                "illuminate/http": "^12.0|^13.0",
                 "illuminate/support": "^12.0|^13.0",
                 "php": ">=8.3",
                 "symfony/process": "^7.0|^8.0"
@@ -5586,7 +5587,11 @@
                 }
             ],
             "description": "Shared Deployer recipes for in-place Git deployment of Laravel apps on Plesk / managed hosting: DB-snapshot pull, storage sync, maintenance-safe deploy, plus the artisan commands the workflow leans on.",
-            "time": "2026-10-28T03:21:24+00:00"
+            "support": {
+                "source": "https://github.com/mmoollllee/laravel-deployer/tree/v0.5.10",
+                "issues": "https://github.com/mmoollllee/laravel-deployer/issues"
+            },
+            "time": "2026-12-18T10:59:11+00:00"
         },
         {
             "name": "monolog/monolog",
