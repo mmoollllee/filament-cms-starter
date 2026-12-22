@@ -4903,16 +4903,16 @@
         },
         {
             "name": "mmoollllee/filament-builder-extensions",
-            "version": "v0.3.2",
+            "version": "v0.3.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mmoollllee/filament-builder-extensions.git",
-                "reference": "9cfef033a68e7d0df5d71f0891b2a2c8b3c0b409"
+                "reference": "d61303fb7f0ab64a23b30979c4cd9421c1a079d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-builder-extensions/zipball/9cfef033a68e7d0df5d71f0891b2a2c8b3c0b409",
-                "reference": "9cfef033a68e7d0df5d71f0891b2a2c8b3c0b409",
+                "url": "https://api.github.com/repos/mmoollllee/filament-builder-extensions/zipball/d61303fb7f0ab64a23b30979c4cd9421c1a079d2",
+                "reference": "d61303fb7f0ab64a23b30979c4cd9421c1a079d2",
                 "shasum": ""
             },
             "require": {
@@ -4995,23 +4995,23 @@
                 "title"
             ],
             "support": {
-                "source": "https://github.com/mmoollllee/filament-builder-extensions/tree/v0.3.2",
+                "source": "https://github.com/mmoollllee/filament-builder-extensions/tree/v0.3.3",
                 "issues": "https://github.com/mmoollllee/filament-builder-extensions/issues"
             },
-            "time": "2026-12-01T21:13:21+00:00"
+            "time": "2026-12-22T11:41:57+00:00"
         },
         {
             "name": "mmoollllee/filament-cms",
-            "version": "v0.26.6",
+            "version": "v0.26.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mmoollllee/filament-cms.git",
-                "reference": "772b8dfb6875bcaf842a408960da6292dde22230"
+                "reference": "5eb76a57389c5a204cc2a31e318a9ee4aa34843a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/772b8dfb6875bcaf842a408960da6292dde22230",
-                "reference": "772b8dfb6875bcaf842a408960da6292dde22230",
+                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/5eb76a57389c5a204cc2a31e318a9ee4aa34843a",
+                "reference": "5eb76a57389c5a204cc2a31e318a9ee4aa34843a",
                 "shasum": ""
             },
             "require": {
@@ -5023,7 +5023,7 @@
                 "filament/filament": "^5.12.1",
                 "mansoor/filament-versionable": "^5.1",
                 "mmoollllee/filament-builder-extensions": "^0.3.1",
-                "mmoollllee/filament-cms-core": "^0.26.5",
+                "mmoollllee/filament-cms-core": "^0.26.6",
                 "mmoollllee/filament-tenant-access": "^0.1",
                 "pbmedia/laravel-ffmpeg": "^8.9",
                 "php": "^8.2",
@@ -5087,23 +5087,23 @@
             ],
             "description": "Shared, updatable CMS engine for multi-tenant marketing websites (Laravel 12/13 + Filament v5): content types, block builder, layout presets, fragments, redirects and the complete admin panel.",
             "support": {
-                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.6",
+                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.7",
                 "issues": "https://github.com/mmoollllee/filament-cms/issues"
             },
-            "time": "2026-12-18T11:37:19+00:00"
+            "time": "2026-12-22T11:45:02+00:00"
         },
         {
             "name": "mmoollllee/filament-cms-core",
-            "version": "v0.26.5",
+            "version": "v0.26.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mmoollllee/filament-cms-core.git",
-                "reference": "4140c6d783fbe07185f112952fb07dd77e4621a3"
+                "reference": "1b50aaf0cac455ef3cba48071c98f49cb410e4b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-cms-core/zipball/4140c6d783fbe07185f112952fb07dd77e4621a3",
-                "reference": "4140c6d783fbe07185f112952fb07dd77e4621a3",
+                "url": "https://api.github.com/repos/mmoollllee/filament-cms-core/zipball/1b50aaf0cac455ef3cba48071c98f49cb410e4b1",
+                "reference": "1b50aaf0cac455ef3cba48071c98f49cb410e4b1",
                 "shasum": ""
             },
             "require": {
@@ -5165,10 +5165,10 @@
             ],
             "description": "The content engine of filament-cms (Laravel 12/13 + Filament v5): content types, the block builder, the RichEditor stack, drafts, versions, locking and media — for sites built on filament-cms and for apps that bring their own tenancy and panels.",
             "support": {
-                "source": "https://github.com/mmoollllee/filament-cms-core/tree/v0.26.5",
+                "source": "https://github.com/mmoollllee/filament-cms-core/tree/v0.26.6",
                 "issues": "https://github.com/mmoollllee/filament-cms-core/issues"
             },
-            "time": "2026-12-14T19:23:47+00:00"
+            "time": "2026-12-22T11:41:57+00:00"
         },
         {
             "name": "mmoollllee/filament-consent-control",

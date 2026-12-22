@@ -39,7 +39,6 @@ class TenantFactory extends Factory
             'postal_code' => null,
             'city' => null,
             'country' => null,
-            'footer_text' => null,
             'social_links' => null,
             'default_seo_title' => null,
             'default_seo_description' => null,
@@ -65,7 +64,6 @@ class TenantFactory extends Factory
             'postal_code' => fake()->postcode(),
             'city' => fake()->city(),
             'country' => 'Deutschland',
-            'footer_text' => fake()->sentence(),
             'social_links' => [
                 [
                     'network' => 'linkedin',
