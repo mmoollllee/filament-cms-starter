@@ -4994,16 +4994,16 @@
         },
         {
             "name": "mmoollllee/filament-cms",
-            "version": "v0.26.8",
+            "version": "v0.26.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mmoollllee/filament-cms.git",
-                "reference": "a15f61e292df84ff5b6717f3189409b16168d9a1"
+                "reference": "a510583c9391b9ab5a4a819913d1385b79c0e39a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/a15f61e292df84ff5b6717f3189409b16168d9a1",
-                "reference": "a15f61e292df84ff5b6717f3189409b16168d9a1",
+                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/a510583c9391b9ab5a4a819913d1385b79c0e39a",
+                "reference": "a510583c9391b9ab5a4a819913d1385b79c0e39a",
                 "shasum": ""
             },
             "require": {
@@ -5079,10 +5079,10 @@
             ],
             "description": "Shared, updatable CMS engine for multi-tenant marketing websites (Laravel 12/13 + Filament v5): content types, block builder, layout presets, fragments, redirects and the complete admin panel.",
             "support": {
-                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.8",
+                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.9",
                 "issues": "https://github.com/mmoollllee/filament-cms/issues"
             },
-            "time": "2026-12-22T12:40:18+00:00"
+            "time": "2026-12-22T13:08:29+00:00"
         },
         {
             "name": "mmoollllee/filament-cms-core",
