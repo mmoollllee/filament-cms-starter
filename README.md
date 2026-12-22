@@ -43,7 +43,7 @@ cd mein-projekt.de && rm -rf .git && git init
 #    UND satis.ralphjsmit.com (Media Library Pro). Liegt NICHT im Repo:
 cp ../pernes-hebesysteme.de/auth.json .
 
-# 3. Setup (composer install, .env, key, migrate, storage:link, seed, npm build)
+# 3. Setup (composer install, .env, APP_KEY, SPAMPROTECT_KEY, migrate, storage:link, seed, npm build)
 composer run setup
 ```
 
