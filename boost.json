@@ -10,7 +10,8 @@
     "mcp": true,
     "nightwatch_mcp": false,
     "packages": [
-        "filament/blueprint"
+        "filament/blueprint",
+        "mmoollllee/filament-cms"
     ],
     "sail": false,
     "skills": [
