@@ -2,13 +2,13 @@
 @import '../../vendor/mmoollllee/laravel-consent-control/resources/dist/css/consent-message.css';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
 @source '../**/*.blade.php';
 @source '../**/*.js';
 @source '../../vendor/mmoollllee/laravel-consent-control/resources/views/components/**/*.blade.php';
-/* The CMS packages' own views and blocks (the section block among them). Without
-   these, their classes reached the bundle only through storage/framework/views,
-   which is empty on a fresh server, so the first build there came out without them. */
+/* The CMS packages' own views and blocks (the section block among them). Tailwind
+   skips vendor/, so a package with classes of its own needs its line here. The view
+   cache (storage/framework/views) is left out on purpose: it holds the panel's views
+   too, so the stylesheet would depend on which pages had been opened before. */
 @source '../../vendor/mmoollllee/filament-cms/resources/views/**/*.blade.php';
 @source '../../vendor/mmoollllee/filament-cms-core/resources/views/**/*.blade.php';
 @source '../../vendor/mmoollllee/filament-cms-core/resources/blocks/**/*.blade.php';
