@@ -4994,16 +4994,16 @@
         },
         {
             "name": "mmoollllee/filament-cms",
-            "version": "v0.26.11",
+            "version": "v0.26.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mmoollllee/filament-cms.git",
-                "reference": "d875bcc290f40fc5cb9ba3c1c71423daf6ea9a89"
+                "reference": "f51823dfc15666feb2c460a54ebd4acb7abf56a0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/d875bcc290f40fc5cb9ba3c1c71423daf6ea9a89",
-                "reference": "d875bcc290f40fc5cb9ba3c1c71423daf6ea9a89",
+                "url": "https://api.github.com/repos/mmoollllee/filament-cms/zipball/f51823dfc15666feb2c460a54ebd4acb7abf56a0",
+                "reference": "f51823dfc15666feb2c460a54ebd4acb7abf56a0",
                 "shasum": ""
             },
             "require": {
@@ -5062,9 +5062,11 @@
             },
             "scripts": {
                 "test": [
+                    "Composer\\Config::disableProcessTimeout",
                     "@php vendor/bin/pest"
                 ],
                 "test:webkit": [
+                    "Composer\\Config::disableProcessTimeout",
                     "@php vendor/bin/pest --testsuite=Browser --browser safari"
                 ],
                 "build": [
@@ -5079,10 +5081,10 @@
             ],
             "description": "Shared, updatable CMS engine for multi-tenant marketing websites (Laravel 12/13 + Filament v5): content types, block builder, layout presets, fragments, redirects and the complete admin panel.",
             "support": {
-                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.11",
+                "source": "https://github.com/mmoollllee/filament-cms/tree/v0.26.12",
                 "issues": "https://github.com/mmoollllee/filament-cms/issues"
             },
-            "time": "2026-12-23T19:26:22+00:00"
+            "time": "2026-12-23T22:05:08+00:00"
         },
         {
             "name": "mmoollllee/filament-cms-core",
