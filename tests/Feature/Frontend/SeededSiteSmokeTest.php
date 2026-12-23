@@ -20,6 +20,16 @@ it('renders the seeded kontakt page with the live contact form', function () {
         ->assertSeeLivewire('kontakt-form');
 });
 
+/**
+ * By its label, not its class: the consent banner holds an element with the same class, but
+ * only until the visitor has chosen.
+ */
+it('lets visitors change their cookie choice at the foot of the privacy page', function () {
+    $this->get(tenantUrl('/datenschutz'))
+        ->assertOk()
+        ->assertSeeInOrder(['Datenschutzerklärung hier einfügen', 'Cookie-Einstellungen ändern', '</main>'], false);
+});
+
 it('serves robots.txt and sitemap.xml for the tenant', function () {
     $this->get(tenantUrl('/robots.txt'))->assertOk();
     $this->get(tenantUrl('/sitemap.xml'))->assertOk();

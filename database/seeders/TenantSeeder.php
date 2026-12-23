@@ -208,7 +208,13 @@ class TenantSeeder extends Seeder
                 'sort' => 50,
                 'blocks' => [
                     $section([
-                        $textBlock('Datenschutzerklärung', '<p>Platzhalter — Datenschutzerklärung hier einfügen.</p>'),
+                        $textBlock(
+                            'Datenschutzerklärung',
+                            '<p>Platzhalter — Datenschutzerklärung hier einfügen.</p>'
+                                // Reopens the consent banner. Keep it when the text is replaced: a consent
+                                // has to be as easy to withdraw as it was to give (Art. 7 (3) GDPR).
+                                .'<p>[consent_settings class="btn btn-primary"]</p>',
+                        ),
                     ]),
                 ],
             ],
