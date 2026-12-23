@@ -1,7 +1,11 @@
 <?php
 
+use App\Providers\AppServiceProvider;
+use App\Providers\CmsServiceProvider;
+use App\Providers\Filament\PanelProvider;
+
 return [
-    App\Providers\AppServiceProvider::class,
-    App\Providers\CmsServiceProvider::class,
-    App\Providers\Filament\PanelProvider::class,
+    AppServiceProvider::class,
+    CmsServiceProvider::class,
+    PanelProvider::class,
 ];
