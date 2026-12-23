@@ -1,5 +1,3 @@
-import './bootstrap';
-
 // Flyout-/Onepager-Mechanik aus dem filament-cms-Package (siteOnepager,
 // siteChildNavigation inkl. menuOpen/toggleMenu) — Vendor-Import statt
 // lokaler Kopien; Override-Hooks siehe Doku in frontend/index.js.
