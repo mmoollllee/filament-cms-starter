@@ -4242,16 +4242,16 @@
         },
         {
             "name": "league/html-to-markdown",
-            "version": "5.2.8",
+            "version": "5.2.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/html-to-markdown.git",
-                "reference": "41e24cb40841a5c432b78537120e83be6952b366"
+                "reference": "62fe1c6b8160c429d5d70614b20203affc4101ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/41e24cb40841a5c432b78537120e83be6952b366",
-                "reference": "41e24cb40841a5c432b78537120e83be6952b366",
+                "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/62fe1c6b8160c429d5d70614b20203affc4101ea",
+                "reference": "62fe1c6b8160c429d5d70614b20203affc4101ea",
                 "shasum": ""
             },
             "require": {
@@ -4266,7 +4266,7 @@
                 "scrutinizer/ocular": "^1.6",
                 "symfony/process": "^5.4 || ^6.0 || ^7.0 || ^8.0",
                 "unleashedtech/php-coding-standard": "^2.7 || ^3.0",
-                "vimeo/psalm": "^4.22 || ^5.0 || ^6.0"
+                "vimeo/psalm": "^4.22 || ^5.0 || ^6.0 || ^7.0"
             },
             "bin": [
                 "bin/html-to-markdown"
@@ -4308,7 +4308,7 @@
             ],
             "support": {
                 "issues": "https://github.com/thephpleague/html-to-markdown/issues",
-                "source": "https://github.com/thephpleague/html-to-markdown/tree/5.2.8"
+                "source": "https://github.com/thephpleague/html-to-markdown/tree/5.2.11"
             },
             "funding": [
                 {
@@ -4324,8 +4324,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-28T03:32:28+00:00",
-            "published-time": "2026-12-28T11:10:25+00:00"
+            "time": "2026-12-30T00:59:56+00:00",
+            "published-time": "2026-12-30T03:54:25+00:00"
         },
         {
             "name": "league/mime-type-detection",
@@ -5810,16 +5810,16 @@
         },
         {
             "name": "nette/php-generator",
-            "version": "v4.2.6",
+            "version": "v4.2.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/php-generator.git",
-                "reference": "c8370353122485f4c4bc87151abcf886c87013eb"
+                "reference": "0af52e45f94ed9513fef5dae030e306bfbe4a713"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/php-generator/zipball/c8370353122485f4c4bc87151abcf886c87013eb",
-                "reference": "c8370353122485f4c4bc87151abcf886c87013eb",
+                "url": "https://api.github.com/repos/nette/php-generator/zipball/0af52e45f94ed9513fef5dae030e306bfbe4a713",
+                "reference": "0af52e45f94ed9513fef5dae030e306bfbe4a713",
                 "shasum": ""
             },
             "require": {
@@ -5876,10 +5876,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nette/php-generator/issues",
-                "source": "https://github.com/nette/php-generator/tree/v4.2.6"
+                "source": "https://github.com/nette/php-generator/tree/v4.2.7"
             },
-            "time": "2026-12-28T18:11:39+00:00",
-            "published-time": "2026-12-28T18:22:15+00:00"
+            "time": "2026-12-29T10:25:57+00:00",
+            "published-time": "2026-12-29T10:28:15+00:00"
         },
         {
             "name": "nette/schema",
@@ -6182,16 +6182,16 @@
         },
         {
             "name": "openspout/openspout",
-            "version": "v4.33.1",
+            "version": "v4.33.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/openspout/openspout.git",
-                "reference": "82f741346e740301c5fcacb330ca5b8bb70e6243"
+                "reference": "f83e2a48257434caf73d61dfb84c92dd5f6ef62f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/openspout/openspout/zipball/82f741346e740301c5fcacb330ca5b8bb70e6243",
-                "reference": "82f741346e740301c5fcacb330ca5b8bb70e6243",
+                "url": "https://api.github.com/repos/openspout/openspout/zipball/f83e2a48257434caf73d61dfb84c92dd5f6ef62f",
+                "reference": "f83e2a48257434caf73d61dfb84c92dd5f6ef62f",
                 "shasum": ""
             },
             "require": {
@@ -6259,7 +6259,7 @@
             ],
             "support": {
                 "issues": "https://github.com/openspout/openspout/issues",
-                "source": "https://github.com/openspout/openspout/tree/v4.33.1"
+                "source": "https://github.com/openspout/openspout/tree/v4.33.2"
             },
             "funding": [
                 {
@@ -6271,8 +6271,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-24T14:04:42+00:00",
-            "published-time": "2026-12-24T14:40:19+00:00"
+            "time": "2026-12-29T20:16:41+00:00",
+            "published-time": "2026-12-29T20:17:47+00:00"
         },
         {
             "name": "overtrue/laravel-versionable",
